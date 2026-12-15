@@ -1,4 +1,4 @@
-"""Collect all experiment outputs into manuscript-ready tables, figures and a numbers sheet.
+"""Collect all experiment outputs into tables, figures and a numbers sheet.
 
 Usage:  python make_report.py --results results --out report
 Reads whatever runs exist under --results (holdout*, gkfold*, loso*, complexity_*), so it can
