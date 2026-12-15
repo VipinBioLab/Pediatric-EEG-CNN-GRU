@@ -1,0 +1,11 @@
+# data (download separately, see README) and generated outputs
+data/
+DataSet/
+results*/
+report*/
+logs/
+activate_env.sh
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

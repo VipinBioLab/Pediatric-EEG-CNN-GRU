@@ -1,0 +1,5 @@
+Model,Parameters,MACs (M),FLOPs (M),GPU latency (ms),GPU throughput (segments/s),CPU latency (ms),CPU throughput (segments/s)
+LSTM,"35,009",85.85,174.90,2.74,"18,155",7.90,679
+GRU,"26,817",64.39,132.22,2.33,"19,142",54.88,235
+1D-CNN-LSTM,"29,441",19.98,40.69,0.70,"80,055",1.47,"2,410"
+1D-CNN-GRU,"23,425",16.06,32.89,0.59,"88,309",7.37,"1,822"

@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1,AUC,Sensitivity,Specificity,Children correct,Acc. 95% CI
+1D-CNN-LSTM,69.7,68.6,66.7,67.0,68.0,81.9,51.5,16/21,53.0--84.1
+1D-CNN-GRU,71.7,70.6,70.5,70.5,71.1,77.0,63.9,17/21,57.6--84.3
