@@ -2,7 +2,7 @@
 
 PyTorch code to reproduce all experiments of the revised manuscript
 
-> K. Kavitha, V. Venugopal, M. K. Kar, V. Sowmya, *Epileptic Seizure Classification in Children Using Hybrid Deep Learning Model*, Franklin Open (manuscript FRAOPE-D-25-01168, under revision).
+> K. Kavitha, V. Venugopal, M. K. Kar, V. Sowmya, *Epileptic Seizure Classification in Children Using Hybrid Deep Learning Model*, Franklin Open.
 
 The task is to classify 10-s segments of routine scalp EEG as coming from a child with epilepsy (interictal epileptiform discharges, IEDs, present) or from a child whose routine EEG is IED-free. The repository contains:
 
