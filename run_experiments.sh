@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Run every experiment for the revised manuscript, then build the report.
 #
 #   bash run_experiments.sh              # all stages
 #   STAGES="3 4" bash run_experiments.sh # only some stages
@@ -101,7 +100,3 @@ for S in $STAGES; do
     *) echo "unknown stage $S" ;;
   esac
 done
-
-log "report"
-python make_report.py --results "$OUT" --out "$REPORT_DIR" | tee -a logs/progress.log
-log "done. Copy the '$REPORT_DIR' folder (and optionally 'results') back and send it for the manuscript update."
