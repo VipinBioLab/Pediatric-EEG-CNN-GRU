@@ -1,4 +1,4 @@
-"""PyTorch models for FRAOPE-D-25-01168 (revised manuscript, Sections 2.3-2.4, Table 2).
+"""PyTorch models
 
 All four models take a batch of 10-s epochs shaped (batch, 2560, channels) and return one logit
 per epoch (apply a sigmoid for P(epileptic)). The architectures and trainable-parameter counts are
