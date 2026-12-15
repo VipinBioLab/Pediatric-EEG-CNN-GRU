@@ -1,4 +1,4 @@
-"""Training and evaluation (PyTorch) for the revised manuscript (Sections 2.5-2.6, Tables 3-4, Figs. 6-7).
+"""Training and evaluation.
 
 Modes
   holdout : stratified random 80:20 split of epochs (segment-level, as in the original
